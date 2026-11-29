@@ -1,0 +1,34 @@
+# Python environments
+.venv/
+venv/
+.dashboard_venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+.AppleDouble
+Thumbs.db
+
+# Temporary files
+*.log
+tmp/
+temp/
+
+# IDE
+.vscode/
+.idea/
+
+# Large raw datasets (keep processed data tracked separately)
+dataset/raw/
