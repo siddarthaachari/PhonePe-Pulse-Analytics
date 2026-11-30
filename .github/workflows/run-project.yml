@@ -1,0 +1,29 @@
+name: PhonePe Pulse Analytics - Run Project
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  run-project:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas numpy jupyter nbconvert
+
+      - name: Execute data preparation notebook
+        run: |
+          jupyter nbconvert --to notebook --execute 02_Tableau_Data_Preparation.ipynb
