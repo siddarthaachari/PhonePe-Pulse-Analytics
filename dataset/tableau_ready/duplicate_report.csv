@@ -1,0 +1,15 @@
+Dataset,Duplicate_Rows,Action
+yearly_top_merchant_growth,0,Preserved — no automatic deletion
+district_users,0,Preserved — no automatic deletion
+top_transactions,0,Preserved — no automatic deletion
+map_merchants,0,Preserved — no automatic deletion
+top_users,0,Preserved — no automatic deletion
+yearly_map_merchant_growth,0,Preserved — no automatic deletion
+yearly_merchant_growth,0,Preserved — no automatic deletion
+dataset_audit_report,0,Preserved — no automatic deletion
+aggregated_transactions,0,Preserved — no automatic deletion
+aggregated_users,0,Preserved — no automatic deletion
+yearly_user_growth,0,Preserved — no automatic deletion
+top_merchants,0,Preserved — no automatic deletion
+aggregated_merchants,0,Preserved — no automatic deletion
+district_transactions,0,Preserved — no automatic deletion

@@ -1,0 +1,15 @@
+Dataset,Rows,Columns,Missing_Values,Duplicate_Rows,Memory_MB
+yearly_top_merchant_growth,9,3,1,0,0.0
+district_users,26622,5,0,0,4.21
+top_transactions,10200,6,0,0,2.213
+map_merchants,24737,5,0,0,3.911
+top_users,10200,5,0,0,1.611
+yearly_map_merchant_growth,9,3,1,0,0.0
+yearly_merchant_growth,9,3,1,0,0.0
+dataset_audit_report,13,6,0,0,0.002
+aggregated_transactions,3671,5,0,0,0.538
+aggregated_users,1224,4,0,0,0.107
+yearly_user_growth,9,3,1,0,0.0
+top_merchants,9732,5,0,0,1.537
+aggregated_merchants,1178,4,0,0,0.103
+district_transactions,26616,6,0,0,4.412

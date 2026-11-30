@@ -1,0 +1,15 @@
+Dataset_Name,Tableau_File,Rows,Columns,Column_Names,Status
+yearly_top_merchant_growth,yearly_top_merchant_growth_tableau.csv,9,3,"year, registered_merchants, yoy_growth_percentage",Prepared
+district_users,district_users_tableau.csv,26622,5,"state, district, year, quarter, registered_users",Prepared
+top_transactions,top_transactions_tableau.csv,10200,6,"state, district, year, quarter, transaction_count, metric_type",Prepared
+map_merchants,map_merchants_tableau.csv,24737,5,"state, district, year, quarter, registered_merchants",Prepared
+top_users,top_users_tableau.csv,10200,5,"state, district, year, quarter, registered_users",Prepared
+yearly_map_merchant_growth,yearly_map_merchant_growth_tableau.csv,9,3,"year, registered_merchants, yoy_growth_percentage",Prepared
+yearly_merchant_growth,yearly_merchant_growth_tableau.csv,9,3,"year, registered_merchants, yoy_growth_percentage",Prepared
+dataset_audit_report,dataset_audit_report_tableau.csv,13,6,"file_name, rows, columns, missing_values, duplicate_rows, file_size_mb",Prepared
+aggregated_transactions,aggregated_transactions_tableau.csv,3671,5,"state, year, quarter, transaction_type, transaction_count",Prepared
+aggregated_users,aggregated_users_tableau.csv,1224,4,"state, year, quarter, registered_users",Prepared
+yearly_user_growth,yearly_user_growth_tableau.csv,9,3,"year, registered_users, growth_percentage",Prepared
+top_merchants,top_merchants_tableau.csv,9732,5,"state, district, year, quarter, registered_merchants",Prepared
+aggregated_merchants,aggregated_merchants_tableau.csv,1178,4,"state, year, quarter, registered_merchants",Prepared
+district_transactions,district_transactions_tableau.csv,26616,6,"state, district, year, quarter, transaction_count, transaction_amount",Prepared

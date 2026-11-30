@@ -1,0 +1,14 @@
+file_name,rows,columns,missing_values,duplicate_rows,file_size_mb
+aggregated_merchants.csv,1178,4,0,0,0.03
+aggregated_transactions.csv,3671,6,0,0,0.12
+aggregated_users.csv,1224,4,0,0,0.03
+district_transactions.csv,26616,6,0,0,1.6
+district_users.csv,26622,5,0,0,1.11
+map_merchants.csv,24737,5,0,0,0.99
+top_merchants.csv,9732,5,0,0,0.39
+top_transactions.csv,10200,6,0,0,0.49
+top_users.csv,10200,5,0,0,0.42
+yearly_map_merchant_growth.csv,9,3,1,0,0.0
+yearly_merchant_growth.csv,9,3,1,0,0.0
+yearly_top_merchant_growth.csv,9,3,1,0,0.0
+yearly_user_growth.csv,9,3,1,0,0.0
